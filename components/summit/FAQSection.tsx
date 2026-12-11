@@ -17,11 +17,13 @@ const faqItems2027: FAQItem[] = [
   },
   {
     question: 'When and where is HPS 2027?',
-    answer: 'February 26–27, 2027 at The Space in RiNo, Denver, Colorado. Focused programming and workshops run those two days; a detailed schedule and side activities will follow. An optional pre-summit ski day on February 25th is also planned — details to follow, so check back.',
+    answer:
+      'February 26–27, 2027 at The Space in RiNo, Denver, Colorado. All times are Mountain Time (MT). Friday and Saturday: doors open and breakfast 9:00–10:00 AM, stage programming 10:00 AM–12:00 PM, lunch 12:00–1:00 PM, workshops 1:00–3:30 PM, close-out 3:30–4:00 PM (Friday: lightning talks and awards; Saturday: casual wrap), then hang out at The Space from 4:00–6:00 PM (venue clears at 6:00 PM). Thursday, Feb 25 is an optional ski day (resort TBD): meet at The Space at 6:30 AM, shuttles depart at 7:00 AM, meet the vans at 2:00 PM and head back at 2:30 PM. Welcome happy hour at The Space, 5:00–8:00 PM (drinks and pizza). Speaker lineup to follow.',
   },
   {
     question: 'What\'s included in the ticket?',
-    answer: 'Your $350 ticket covers meals during the summit, the after-party, and full access to all talks, workshops, and the demo floor. The optional ski day and your travel and lodging are not included.',
+    answer:
+      'Your $350 ticket covers meals during the summit, the Thursday welcome happy hour and evening hangs, and full access to all talks, workshops, and the demo floor. The optional ski day and your travel and lodging are not included.',
   },
   {
     question: 'Where should I stay, and how do I get there?',

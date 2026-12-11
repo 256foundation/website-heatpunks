@@ -26,7 +26,11 @@ export const summit2027Info = {
     price: 350,
     currency: 'USD',
     paymentOptions: ['fiat', 'bitcoin'] as const,
-    includes: ['Meals during the summit', 'After-party', 'All talks, workshops & demos'],
+    includes: [
+      'Meals during the summit',
+      'Thursday welcome happy hour and evening hangs',
+      'All talks, workshops & demos',
+    ],
     note: 'Tickets are $350. Pay in fiat or bitcoin when your spot is confirmed.',
   },
   // Prefer siteConfig.contact.email at call sites; this mirrors it for convenience.

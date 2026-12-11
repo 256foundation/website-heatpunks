@@ -25,7 +25,7 @@ const activities = [
   {
     tag: 'NETWORKING',
     title: 'The Room Itself',
-    body: 'Mining developers, HVAC and building pros, firmware hackers, and policy people in one place. Meals and the after-party are included — and the optional Feb 25 ski day is where a lot of it happens.',
+    body: 'Mining developers, HVAC and building pros, firmware hackers, and policy people in one place. Meals, the Thursday welcome happy hour, and evening hangs are included, and the optional Feb 25 ski day is where a lot of it happens.',
     icon: '◈',
     color: 'var(--muted)',
   },
@@ -70,8 +70,10 @@ export function WhatToExpectSection() {
 
         {/* Agenda note */}
         <div className="mt-8 p-4 bg-[var(--background)] border border-[var(--card-border)] font-mono text-xs text-[var(--muted)]">
-          <span className="text-[var(--terminal-color)]">NOTE_</span> Detailed schedule and side
-          activities will follow, along with the speaker lineup. Join the waitlist to stay informed.
+          <span className="text-[var(--terminal-color)]">NOTE_</span> Daily schedule is posted in
+          Event Details, all times Mountain Time (MT), including the Thursday, Feb 25 welcome happy
+          hour at The Space (5:00–8:00 PM). Speaker lineup to follow. Join the waitlist to stay
+          informed.
         </div>
 
         {/* Call for content */}
