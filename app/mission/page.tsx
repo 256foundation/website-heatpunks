@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { siteConfig } from '@/data/site';
 import { pageMetadata } from '@/lib/metadata';
+import { FiscalStewardNote } from '@/components/shared/FiscalStewardNote';
 
 export const metadata = pageMetadata('mission');
 
@@ -44,8 +45,8 @@ const approaches = [
     description: 'Free books, videos, tutorials',
   },
   {
-    title: 'Fund development',
-    description: '256 Foundation grants for open-source mining & heating work',
+    title: 'Support the fund',
+    description: 'The Hashrate Heatpunks Fund covers community infrastructure, open-source heating resources, and the Summit',
   },
   {
     title: 'Connect industries',
@@ -176,18 +177,10 @@ export default function MissionPage() {
             <h2 className="font-mono text-2xl md:text-3xl font-bold tracking-wide mt-2 mb-4">
               OUR <span className="text-[var(--accent)]">APPROACH</span>
             </h2>
-            <p className="text-[var(--muted)] max-w-2xl">
-              We&apos;re a project of the{' '}
-              <a
-                href={siteConfig.foundation.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[var(--terminal-color)] hover:text-[var(--accent)] transition-colors"
-              >
-                256 Foundation
-              </a>
-              , a 501(c)(3) nonprofit with the mission of {siteConfig.foundation.mission}.
-            </p>
+            <FiscalStewardNote
+              className="text-[var(--muted)] max-w-2xl leading-relaxed"
+              linkClassName="text-[var(--terminal-color)] hover:text-[var(--accent)] transition-colors"
+            />
           </div>
 
           <div className="grid sm:grid-cols-2 gap-4 max-w-3xl">
@@ -227,12 +220,12 @@ export default function MissionPage() {
 
           <div className="flex flex-wrap gap-3">
             <a
-              href={siteConfig.foundation.donate}
+              href={siteConfig.fund.url}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary group"
             >
-              <span className="relative z-10">SUPPORT THE MISSION ↗</span>
+              <span className="relative z-10">DONATE TO THE HASHRATE HEATPUNKS FUND ↗</span>
               <span className="btn-heat" />
             </a>
             <Link href="/education" className="btn-secondary">

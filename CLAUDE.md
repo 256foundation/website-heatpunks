@@ -4,9 +4,9 @@ Guidance for Claude Code when working in this repository.
 
 ## What this is
 
-The community website for the **Hashrate Heatpunks**, a project of the [256 Foundation](https://256foundation.org). Live at [heatpunks.org](https://heatpunks.org). It's the hub for the community: a landing page with a live forum feed, educational resources (books, guides, summit talk videos), and Heatpunk Summit event pages with full schedules.
+The community website for the **Hashrate Heatpunks**, an independent community of builders. The [256 Foundation](https://256foundation.org/community), a 501(c)(3), is its fiscal steward: it hosts the community's infrastructure and tooling and holds the dedicated Hashrate Heatpunks Fund. Live at [heatpunks.org](https://heatpunks.org). The site stays focused on what Heatpunks is, community links (forum, Telegram, resources), the Heatpunk Summit, and donating to the Heatpunk fund.
 
-**Grants note:** Heatpunks does **not** run its own grant program. Grants are run by the parent [256 Foundation](https://256foundation.org/grants) (open-source Bitcoin mining & decentralization; funds open-source work only). The Heatpunks site only *describes* that program and links out to it — there is no `/grants` page, grants form, or grants API here. `/grants` 308-redirects to `256foundation.org/grants` (see `next.config.js`). See [SPEC-grants-256foundation.md](SPEC-grants-256foundation.md).
+**Grants:** This site does not describe or link to a grant program. There is no `/grants` page, grants form, grants API, or `/grants` redirect. [SPEC-grants-256foundation.md](SPEC-grants-256foundation.md) is a historical spec only.
 
 **Stack:** Next.js 14 (App Router) · React 18 · TypeScript · Tailwind CSS · Web3Forms (client-side form submissions) + hCaptcha (spam protection) · Discourse (read-only API proxy) · Jest + React Testing Library · Docker (standalone output).
 
@@ -34,7 +34,7 @@ Common edits and exactly where they live:
 | To change… | Edit |
 |---|---|
 | External URLs, nav, social links, contact email, foundation info | `data/site.ts` |
-| 256 Foundation grants/donate links (used by re-framed grants copy) | `data/site.ts` → `foundation.grants` / `foundation.donate` |
+| Hashrate Heatpunks Fund donate link, 256 Foundation community link | `data/site.ts` → `fund.url` / `foundation.community` |
 | Summit talk / recap videos | `data/videos.ts` (`/summit/2026` features entry 0; Education page lists all) |
 | Summit schedule | `data/schedule.yaml` |
 | Summit sponsors | `data/sponsors.yaml` |
@@ -61,7 +61,7 @@ public/         Static assets: images, downloadable PDFs
 
 **Pages** are React Server Components; interactive pieces (video carousel, forms, expandable schedule cards, mobile nav, modals) are client components.
 
-Routes: `/`, `/mission`, `/education`, `/summit` (2027, forward-looking), `/summit/2025`, `/summit/2026` (rich archives), `/summit/schedule`, and `/summit/[year]` (a generic archive fallback — its `archivedYears` list is currently empty, so it 404s for all years). `/grants` is not a page — it 308-redirects to `256foundation.org/grants` (`next.config.js`).
+Routes: `/`, `/mission`, `/education`, `/summit` (2027, forward-looking), `/summit/2025`, `/summit/2026` (rich archives), `/summit/schedule`, and `/summit/[year]` (a generic archive fallback — its `archivedYears` list is currently empty, so it 404s for all years). There is no `/grants` route.
 
 **Forms:** `ContactForm.tsx` (landing page) and `WaitlistModal.tsx` (summit pages) each build a `FormData` from their form element (including hidden `access_key`/`subject` inputs and a `botcheck` honeypot) and `fetch()` it straight to Web3Forms — no proxy route in this codebase. Each form is a **separate Web3Forms account entry with its own access key** (`NEXT_PUBLIC_WEB3FORMS_CONTACT_ACCESS_KEY` / `NEXT_PUBLIC_WEB3FORMS_WAITLIST_ACCESS_KEY`) — don't assume one key works for both. Both also embed an `HCaptcha` widget (`@hcaptcha/react-hcaptcha`, using Web3Forms' shared free-tier sitekey) since both Web3Forms forms have hCaptcha required; the token is appended as `h-captcha-response` before submitting. Web3Forms routes each form's notification email to whatever address is configured in its own dashboard entry (currently `tyler@256foundation.org` for both) — that's account-side config, not code.
 

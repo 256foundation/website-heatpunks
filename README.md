@@ -1,10 +1,10 @@
 # Hashrate Heatpunks Website
 
-The community website for the **Hashrate Heatpunks** — a community working on the emerging hashrate heating industry, marrying the bitcoin mining and heating sectors to bring hashrate back to homes and businesses. It's a community project of the [256 Foundation](https://256foundation.org).
+The community website for the **Hashrate Heatpunks** — an independent community working on the emerging hashrate heating industry, marrying the bitcoin mining and heating sectors to bring hashrate back to homes and businesses. The [256 Foundation](https://256foundation.org/community), a 501(c)(3), is its fiscal steward and holds the dedicated Hashrate Heatpunks Fund.
 
 Live at **[heatpunks.org](https://heatpunks.org)**.
 
-The site is the hub for the community: a landing page with a live forum feed, educational resources (books, guides, summit talk videos), an overview of the 256 Foundation grant program, and Heatpunk Summit event pages with full schedules.
+The site is the hub for the community: a landing page with a live forum feed, educational resources (books, guides, summit talk videos), Heatpunk Summit event pages with full schedules, and a link to donate to the Hashrate Heatpunks Fund.
 
 ---
 
@@ -41,7 +41,7 @@ Next.js server (Docker container)      Web3Forms (+ hCaptcha)
 
 **Request flow at a glance:**
 
-- **Pages** (`/`, `/mission`, `/education`, `/summit` (the 2027 summit), `/summit/2025` and `/summit/2026` (rich archives), `/summit/schedule`) are React Server Components. Interactive pieces (video carousel, forms, expandable schedule cards, mobile nav, modals) are client components. A generic `/summit/[year]` fallback route also exists for future archives. `/grants` isn't a page — it 308-redirects to `256foundation.org/grants`.
+- **Pages** (`/`, `/mission`, `/education`, `/summit` (the 2027 summit), `/summit/2025` and `/summit/2026` (rich archives), `/summit/schedule`) are React Server Components. Interactive pieces (video carousel, forms, expandable schedule cards, mobile nav, modals) are client components. A generic `/summit/[year]` fallback route also exists for future archives. There is no `/grants` route.
 - **API routes** handle the dynamic work:
   - `GET /api/og` — generates Open Graph social images on the fly.
 - **Forms** (`ContactForm`, `WaitlistModal`) `fetch()` straight to `https://api.web3forms.com/submit` with a `FormData` payload (including an embedded hCaptcha token) — no proxy route, no email library in this repo. Web3Forms delivers the notification email per its own dashboard configuration.
@@ -68,7 +68,7 @@ Common edits don't require component changes:
 
 - **Summit videos** — edit `data/videos.ts`. The 2026 summit archive (`/summit/2026`) features the first entry and the Education page lists them all.
 - **Schedule & sponsors** — edit `data/schedule.yaml` and `data/sponsors.yaml`.
-- **Site-wide links and navigation** (including the 256 Foundation grants/donate URLs, `foundation.grants` / `foundation.donate`) — edit `data/site.ts`.
+- **Site-wide links and navigation** (including the Hashrate Heatpunks Fund URL, `fund.url`, and the 256 Foundation community link, `foundation.community`) — edit `data/site.ts`.
 
 ---
 
