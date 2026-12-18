@@ -40,23 +40,23 @@ export function HeroSection() {
           </span>
           <span className="text-[var(--card-border)] hidden md:inline">|</span>
           <span>
-            PROJECT UNDER THE{' '}
-            <a href={siteConfig.foundation.url} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] transition-colors">
+            FISCAL STEWARD:{' '}
+            <a href={siteConfig.foundation.community} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] transition-colors">
               256 FOUNDATION
             </a>
-            {' '}- 501(c)(3)
+            {' '}(501(c)(3))
           </span>
         </div>
 
         {/* CTAs */}
-        <div className="flex flex-col lg:flex-row gap-3 justify-center items-center w-full max-w-xs mx-auto lg:max-w-none">
+        <div className="flex flex-col lg:flex-row lg:flex-wrap gap-3 justify-center items-center w-full max-w-xs mx-auto lg:max-w-none">
           <a
-            href={siteConfig.foundation.donate}
+            href={siteConfig.fund.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-outline w-full lg:w-auto whitespace-nowrap text-center"
+            className="btn-outline w-full lg:w-auto text-center"
           >
-            SUPPORT THE MISSION ↗
+            DONATE TO THE HASHRATE HEATPUNKS FUND ↗
           </a>
 
           <a

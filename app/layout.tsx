@@ -77,12 +77,7 @@ export default function RootLayout({
               url: 'https://heatpunks.org',
               logo: 'https://heatpunks.org/images/logo.png',
               foundingDate: '2024',
-              description: 'A community of bitcoiners and heating industry specialists advancing the hashrate heating industry.',
-              parentOrganization: {
-                '@type': 'Organization',
-                name: '256 Foundation',
-                url: 'https://256foundation.org',
-              },
+              description: 'An independent community of builders advancing the hashrate heating industry. Fiscal steward: 256 Foundation (501(c)(3)).',
               address: {
                 '@type': 'PostalAddress',
                 addressLocality: 'Denver',

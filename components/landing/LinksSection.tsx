@@ -64,19 +64,19 @@ export function LinksSection() {
           </a>
         </div>
 
-        {/* 256 Foundation Attribution */}
+        {/* Fiscal steward */}
         <div className="mt-12 pt-8 border-t border-[var(--card-border)]">
           <p className="font-mono text-xs text-[var(--muted)]">
-            <span className="text-[var(--accent)]">&gt;</span> A project of the{' '}
+            <span className="text-[var(--accent)]">&gt;</span> Fiscal steward:{' '}
             <a
-              href={siteConfig.foundation.url}
+              href={siteConfig.foundation.community}
               target="_blank"
               rel="noopener noreferrer"
               className="text-[var(--terminal-color)] hover:text-[var(--accent)] transition-colors"
             >
               256 Foundation
             </a>
-            {' '}— {siteConfig.foundation.mission}
+            {' '}(501(c)(3))
           </p>
         </div>
       </div>

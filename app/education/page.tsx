@@ -4,6 +4,7 @@ import { BookSection } from '@/components/education/BookSection';
 import { VideoSection } from '@/components/education/VideoSection';
 import { summit2026Videos, summit2025Videos } from '@/data/videos';
 import { pageMetadata } from '@/lib/metadata';
+import { FiscalStewardNote } from '@/components/shared/FiscalStewardNote';
 
 export const metadata = pageMetadata('education');
 
@@ -93,45 +94,18 @@ export default function EducationPage() {
               Tutorials, technical guides, installation documentation, safety standards —
               this content doesn&apos;t exist yet because we&apos;re the ones creating it.
             </p>
-            <p className="text-[var(--muted)] text-sm leading-relaxed max-w-2xl mb-4">
-              Want to help build this industry? Our parent nonprofit, the 256 Foundation, funds
-              open-source Bitcoin mining and mining decentralization - and hashrate heating fits
-              squarely within that mission, including the educational content, documentation, and
-              training this space needs. The Foundation funds{' '}
-              <span className="text-[var(--foreground)]">open-source work only</span>, so anything a
-              grant produces - code, docs, or education - must be released publicly.
-            </p>
-            <p className="text-sm text-[var(--muted)] leading-relaxed max-w-2xl">
-              Support this work —{' '}
-              <a
-                href={siteConfig.foundation.donate}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[var(--accent)] hover:underline"
-              >
-                donations to the 256 Foundation
-              </a>{' '}
-              fund free educational content for the hashrate heating industry.
-            </p>
+            <FiscalStewardNote className="text-[var(--muted)] text-sm leading-relaxed max-w-2xl" />
           </div>
 
           <div className="flex flex-wrap gap-3">
             <a
-              href={siteConfig.foundation.grants}
+              href={siteConfig.fund.url}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary group"
             >
-              <span className="relative z-10">SEE THE GRANT PROGRAM ↗</span>
+              <span className="relative z-10">DONATE TO THE HASHRATE HEATPUNKS FUND ↗</span>
               <span className="btn-heat" />
-            </a>
-            <a
-              href={siteConfig.foundation.donate}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-outline"
-            >
-              SUPPORT THE MISSION ↗
             </a>
           </div>
         </div>

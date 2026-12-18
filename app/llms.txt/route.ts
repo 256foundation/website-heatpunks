@@ -16,7 +16,7 @@ export function GET(): Response {
 
   const body = `# ${siteConfig.name}
 
-> A community turning Bitcoin mining heat into practical home and business heating. A project of the 256 Foundation.
+> An independent community of builders turning Bitcoin mining heat into practical home and business heating. Fiscal steward: 256 Foundation (501(c)(3)).
 
 ${siteConfig.tagline}
 
@@ -28,12 +28,11 @@ ${pageLines}
 - [Group chat / Telegram](${siteConfig.links.telegram})
 - [X / Twitter](${siteConfig.links.twitter})
 - [Nostr](${siteConfig.links.nostr})
-- [256 Foundation](${siteConfig.foundation.url}): parent organization — ${siteConfig.foundation.mission}
-- [256 Foundation Grants](${siteConfig.foundation.grants}): open-source Bitcoin mining grants program
-- [256 Foundation Donate](${siteConfig.foundation.donate})
+- [256 Foundation](${siteConfig.foundation.community}): fiscal steward — a 501(c)(3) that hosts Hashrate Heatpunks infrastructure and tooling and holds the dedicated Hashrate Heatpunks Fund
+- [${siteConfig.fund.buttonLabel}](${siteConfig.fund.url})
 
 ## Notes
-- Hashrate Heatpunks does not run its own grant program; grants and donations are run by the 256 Foundation. The /grants path on this site redirects to ${siteConfig.foundation.grants}.
+- Hashrate Heatpunks is an independent community of builders. The 256 Foundation is its fiscal steward. Donations to the Hashrate Heatpunks Fund stay separate and go straight to Heatpunk work: community infrastructure, open-source heating resources, and community events including the Summit.
 - Contact: ${siteConfig.contact.email}
 `;
 

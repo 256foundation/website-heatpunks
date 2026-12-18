@@ -2,6 +2,8 @@
 const FORUM_URL = 'https://forum.heatpunks.org';
 const TELEGRAM_URL = 'https://t.me/heatpunks';
 const FOUNDATION_URL = 'https://256foundation.org';
+const FOUNDATION_COMMUNITY_URL = 'https://256foundation.org/community';
+const HEATPUNKS_FUND_URL = 'https://pay.zaprite.com/pl_TFoKMotEqk';
 
 export const siteConfig = {
   name: 'Hashrate Heatpunks',
@@ -15,7 +17,9 @@ export const siteConfig = {
     forum: FORUM_URL,
     nostr: 'https://primal.net/heatpunks',
     foundation: FOUNDATION_URL,
+    foundationCommunity: FOUNDATION_COMMUNITY_URL,
     foundationGithub: 'https://github.com/256foundation',
+    heatpunksFund: HEATPUNKS_FUND_URL,
   },
 
   contact: {
@@ -24,11 +28,15 @@ export const siteConfig = {
 
   foundation: {
     name: '256 Foundation',
-    mission: 'building the open-source Bitcoin mining ecosystem',
     url: FOUNDATION_URL,
+    community: FOUNDATION_COMMUNITY_URL,
     github: 'https://github.com/256foundation',
-    donate: 'https://www.256foundation.org/donate',
-    grants: 'https://www.256foundation.org/grants',
+  },
+
+  fund: {
+    name: 'Hashrate Heatpunks Fund',
+    url: HEATPUNKS_FUND_URL,
+    buttonLabel: 'Donate to the Hashrate Heatpunks Fund',
   },
 };
 
@@ -48,5 +56,5 @@ export const navigation: NavItem[] = [
   { name: 'Summit', href: '/summit' },
   { name: 'Forum', href: FORUM_URL, external: true, newTab: false },
   { name: 'Group Chat', href: TELEGRAM_URL, external: true },
-  { name: '256 Foundation', href: FOUNDATION_URL, external: true, variant: 'outline' },
+  { name: '256 Foundation', href: FOUNDATION_COMMUNITY_URL, external: true, variant: 'outline' },
 ];

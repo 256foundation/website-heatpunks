@@ -178,7 +178,7 @@ export const pages: Record<string, PageEntry> = {
       command: 'cat archive/2026.txt',
       wordmark: 'HEATPUNK SUMMIT 2026',
       meta: 'THE SECOND GATHERING · DENVER',
-      comment: '// became a 256 foundation project',
+      comment: '// archive of the second gathering',
       alt: 'Terminal window: cat archive/2026.txt → HEATPUNK SUMMIT 2026 · the second gathering · Denver',
     },
   },

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { siteConfig } from '@/data/site';
+import { FiscalStewardNote } from '@/components/shared/FiscalStewardNote';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -20,18 +21,7 @@ export function Footer() {
           {/* About / Attribution */}
           <div>
             <h3 className="font-mono text-xs tracking-wider text-[var(--terminal-color)] mb-4">&gt; ABOUT</h3>
-            <p className="text-sm text-[var(--muted)] mb-4 leading-relaxed">
-              Hashrate Heatpunks is a community project managed under the{' '}
-              <a
-                href={siteConfig.foundation.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[var(--accent)] hover:text-[var(--accent-light)] transition-colors"
-              >
-                {siteConfig.foundation.name}
-              </a>
-              , a 501(c)(3) nonprofit with the mission of {siteConfig.foundation.mission}.
-            </p>
+            <FiscalStewardNote className="text-sm text-[var(--muted)] mb-4 leading-relaxed" />
             <div className="flex gap-4 font-mono text-xs">
               <a
                 href={siteConfig.foundation.url}
@@ -50,12 +40,12 @@ export function Footer() {
                 [GITHUB]
               </a>
               <a
-                href={siteConfig.foundation.donate}
+                href={siteConfig.fund.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[var(--accent)] hover:text-[var(--accent-light)] transition-colors"
               >
-                [DONATE ↗]
+                [DONATE TO THE FUND ↗]
               </a>
             </div>
           </div>
@@ -138,15 +128,16 @@ export function Footer() {
         {/* Copyright */}
         <div className="mt-12 mb-8 pt-8 border-t border-[var(--card-border)]">
           <p className="font-mono text-[10px] text-[var(--muted)] text-center tracking-wider">
-            &copy; {currentYear} HASHRATE HEATPUNKS — A PROJECT OF THE{' '}
+            &copy; {currentYear} HASHRATE HEATPUNKS — FISCAL STEWARD:{' '}
             <a
-              href={siteConfig.foundation.url}
+              href={siteConfig.foundation.community}
               target="_blank"
               rel="noopener noreferrer"
               className="text-[var(--accent)] hover:text-[var(--accent-light)] transition-colors"
             >
               256 FOUNDATION
             </a>
+            {' '}(501(c)(3))
           </p>
         </div>
       </div>
